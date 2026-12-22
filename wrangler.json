@@ -1,0 +1,13 @@
+{
+  "name": "catnap-leaderboard",
+  "main": "src/index.js",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "catnap-leaderboard",
+      "database_id": "53c0859f-5bdb-486e-9cd2-32661c8253f7"
+    }
+  ]
+}
